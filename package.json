@@ -8,6 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
+    "postbuild": "node scripts/create-pages.mjs",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },
