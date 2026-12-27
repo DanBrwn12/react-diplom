@@ -1,0 +1,158 @@
+.shop-menu .nav-link {
+  padding: 0.5rem;
+}
+
+.header-controls-pics {
+  position: relative;
+}
+
+.header-controls-search {
+  display: block;
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  z-index: 2;
+}
+
+.header-controls-search-form {
+  right: 52px;
+  max-width: calc(100vw - 120px);
+  padding-right: 48px;
+  z-index: 1;
+}
+
+.footer-social-link:hover {
+  cursor: default;
+}
+
+.footer-pay {
+  max-width: 360px;
+}
+
+.footer-pay .footer-pay-systems {
+  margin-left: 0;
+}
+
+.catalog-categories button,
+.catalog-item-size {
+  border: 0;
+  background: transparent;
+  color: #727e86;
+  cursor: pointer;
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.image-placeholder {
+  display: grid;
+  place-items: center;
+  background: #f8f9fa;
+  color: #727e86;
+}
+
+.catalog-item td {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 991px) {
+  .shop-menu {
+    order: 1;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .banner-header {
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0;
+    width: 60%;
+    height: auto;
+    font-size: 4.5vw;
+    line-height: 2;
+  }
+}
+
+@media (max-width: 575px) {
+  .navbar-brand img {
+    width: 38vw;
+  }
+
+  .shop-menu .nav-link {
+    width: 50%;
+    text-align: center;
+  }
+
+  .navbar:has(.header-controls-search-form) .navbar-brand {
+    visibility: hidden;
+  }
+
+  .header-controls-search-form {
+    width: calc(100vw - 120px);
+  }
+}
+
+@media (max-width: 350px) {
+  .footer-pay {
+    display: grid;
+    grid-template-columns: repeat(3, 46px);
+    row-gap: 6px;
+  }
+}
+.order-card {
+  max-width: 30rem;
+}
+
+.cart td,
+.cart th {
+  vertical-align: middle;
+}
+
+.cart td[data-label] {
+  white-space: nowrap;
+}
+
+@media (max-width: 767px) {
+  .cart thead,
+  .cart tbody th {
+    display: none;
+  }
+
+  .cart .table,
+  .cart tbody,
+  .cart tfoot,
+  .cart tr,
+  .cart td {
+    display: block;
+    border: 0;
+  }
+
+  .cart tr {
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+    border: 1px solid #dee2e6;
+  }
+
+  .cart td {
+    padding: 0.25rem 0;
+    overflow-wrap: anywhere;
+  }
+
+  .cart td[data-label] {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .cart td[data-label]::before {
+    content: attr(data-label);
+  }
+
+  .cart tfoot tr {
+    text-align: right;
+    font-weight: bold;
+  }
+}
